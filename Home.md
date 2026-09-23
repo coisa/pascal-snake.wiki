@@ -1,5 +1,12 @@
-# Pascal Snake documentation
+# Pascal Snake
 
-The canonical documentation is maintained in [docs/](https://github.com/coisa/pascal-snake/tree/master/docs).
+A college Pascal exercise modernized with a native SDL2 interface.
 
-Automatic publication is being introduced in [PR #4](https://github.com/coisa/pascal-snake/pull/4). This initial page makes the Wiki Git repository available for that workflow.
+- [Project and build instructions](https://github.com/coisa/pascal-snake)
+- [Original project](https://github.com/coisa/pascal-snake/wiki/Baseline)
+- [Architecture](https://github.com/coisa/pascal-snake/wiki/Architecture)
+- [Validation](https://github.com/coisa/pascal-snake/wiki/Validation)
+- [Try the AI modernization challenge](https://github.com/coisa/pascal-snake/wiki/Try-your-Project)
+- [Wiki synchronization](https://github.com/coisa/pascal-snake/wiki/Wiki-Publication)
+
+Documentation is maintained in [docs/](https://github.com/coisa/pascal-snake/tree/master/docs).
